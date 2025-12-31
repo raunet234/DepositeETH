@@ -1,0 +1,33 @@
+{
+  "name": "deposit-eth-indexer",
+  "version": "1.0.0",
+  "description": "Real-time Ethereum Deposit Contract Indexer",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "watch": "nodemon --watch src --exec ts-node src/index.ts"
+  },
+  "keywords": ["ethereum", "indexer", "deposits", "blockchain"],
+  "author": "Rizwan Moulvi",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2",
+    "ethers": "^6.9.0",
+    "redis": "^4.6.10",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "prom-client": "^15.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.10.0",
+    "@types/ws": "^8.5.9",
+    "@types/cors": "^2.8.17",
+    "typescript": "^5.3.2",
+    "ts-node": "^10.9.1",
+    "nodemon": "^3.0.2"
+  }
+}
